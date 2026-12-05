@@ -13,7 +13,7 @@ int first_pos[MAXN];         // 节点在欧拉序中第一次出现的索引
 int euler_seq[2 * MAXN];     // 存放拍扁后的回溯欧拉序
 int timer;                   // 欧拉序计时器
 
-int st[2 * MAXN][20];        // 纯连续二维全局数组，速度的保障
+int st[2 * MAXN][21];        // 纯连续二维全局数组，速度的保障
 int lg[2 * MAXN];            // 预处理的 log 数组
 
 // 扁平的 DFS 函数
